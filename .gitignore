@@ -6,7 +6,8 @@ node_modules/
 build/
 dist/
 out/
-public/
+public/*
+!public/blog-media/
 _site/
 .cache/
 .jekyll-cache/
