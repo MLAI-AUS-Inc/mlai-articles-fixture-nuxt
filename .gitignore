@@ -7,9 +7,6 @@ build/
 dist/
 out/
 public/
-!/public/
-/public/*
-!/public/blog-media/
 _site/
 .cache/
 .jekyll-cache/
